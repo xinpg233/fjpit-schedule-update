@@ -1,15 +1,15 @@
 {
-  "versionCode": 34,
-  "versionName": "1.6.17",
-  "publishedAt": "2026-12-28T13:35:00Z",
-  "apkSize": 6990206,
-  "apkSha256": "c7aa400dc81ff8f0fafe4f1576c51b7b9fcdd6c64df936f56b3c554f30fa8b11",
-  "notes": "全面 Apple 化精修：周课表重做成 Apple 日历周视图（极简表头、蓝底今日圆点、细分隔线、圆角课程块与左侧色条、英文课名均衡换行），周课表桌面小组件同步新样式；设置页的桌面小组件/课表同步行加上 iOS 风圆角图标；登录页卡片去掉阴影，同步说明文案收紧。",
+  "versionCode": 35,
+  "versionName": "1.6.18",
+  "publishedAt": "2026-12-28T14:12:00Z",
+  "apkSize": 6998623,
+  "apkSha256": "2ffd4020a3bc3a9d3394b68b68a3571255cd6071715f34cec8cab12834c76998",
+  "notes": "月视图重做成 Apple 日历月视图：整张白纸加极淡细分隔线，替代一格格独立白卡；蓝底今日圆点、低饱和课程条与左侧细色条；日视图星期条改成 iOS 日历式蓝圈日期；登录页去掉顶部残留分隔线。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/muEJcvwanu",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.17.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.17.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.17/fjpit-schedule-v1.6.17.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.17.apk"
+    "https://aka.doubaocdn.com/s/lzu1hyPZim",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.18.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.18.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.18/fjpit-schedule-v1.6.18.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.18.apk"
   ]
 }
