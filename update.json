@@ -1,15 +1,15 @@
 {
-  "versionCode": 32,
-  "versionName": "1.6.15",
-  "publishedAt": "2026-12-28T11:10:00Z",
-  "apkSize": 6976147,
-  "apkSha256": "dfe3688a692891567feb626a3f27403cc3597dd341514f07725b91ceb2072f1e",
-  "notes": "在「没课」的空状态里藏了彩蛋：元旦、除夕/春节、元宵、情人节、愚人节、劳动节、儿童节、端午、七夕、中秋、教师节、国庆、重阳、程序员节、平安夜、圣诞、跨年等节日会换专属文案；周末、深夜 23 点后以及四季也各有不同。日课表、月视图弹层和今日小组件同步生效。",
+  "versionCode": 33,
+  "versionName": "1.6.16",
+  "publishedAt": "2026-12-28T13:18:00Z",
+  "apkSize": 6983797,
+  "apkSha256": "5cbed1d5a8a90ddaa51a3e80f13fa7d5bbe6b72892f11bc2e262e525ca1de6a5",
+  "notes": "界面图标化精修：顶部「刷新」「设置」换成 Apple 风圆形玻璃图标按钮，刷新时图标会旋转；切周/切月箭头、回到本周/本月、周次下拉箭头、设置页返回与行尾箭头全部换成矢量图标；设置页「检查更新」「下载并安装」补上小图标，桌面小组件箭头也同步换成矢量图标。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/bZ3w6J4yBM",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.15.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.15.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.15/fjpit-schedule-v1.6.15.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.15.apk"
+    "https://aka.doubaocdn.com/s/lCBeTBEy7q",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.16.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.16.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.16/fjpit-schedule-v1.6.16.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.16.apk"
   ]
 }
