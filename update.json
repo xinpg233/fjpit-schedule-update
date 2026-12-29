@@ -1,15 +1,15 @@
 {
-  "versionCode": 40,
-  "versionName": "1.6.23",
-  "publishedAt": "2026-12-29T14:27:00Z",
-  "apkSize": 6996415,
-  "apkSha256": "cbd1b32fb399ec35040ac020f5885d32afc9743aabe229eef01782e16c34d209",
-  "notes": "地点主次更清楚：日课表与课程详情里主地点（什么楼 + 房间号）保持醒目，括号里的校区、直播室等补充信息自动缩小变灰但完整保留；今日课表小组件去掉左侧悬浮色条，改为浅色圆角卡片搭配同色系细描边，与周视图、周小组件风格统一。",
+  "versionCode": 41,
+  "versionName": "1.6.24",
+  "publishedAt": "2026-12-29T14:37:00Z",
+  "apkSize": 6996455,
+  "apkSha256": "fe9d22c415cf06e134f15de6ab7ca8304ed6fbd54a313753dfd97c13bf7376a5",
+  "notes": "今日课表小组件右上角「今天」按钮改为胶囊圆角，去掉直角浅蓝色块；日课表与课程详情地点保持主次层级（主地点醒目、括号补充信息自动缩小变灰但完整保留），今日小组件继续使用浅色圆角卡片 + 同色系细描边。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/IrVjn79m9l",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.23.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.23.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.23/fjpit-schedule-v1.6.23.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.23.apk"
+    "https://aka.doubaocdn.com/s/3KScZFiBXJ",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.24.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.24.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.24/fjpit-schedule-v1.6.24.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.24.apk"
   ]
 }
