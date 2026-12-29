@@ -1,15 +1,15 @@
 {
-  "versionCode": 38,
-  "versionName": "1.6.21",
-  "publishedAt": "2026-12-29T04:21:00Z",
-  "apkSize": 6994511,
-  "apkSha256": "b0499459b7e21d7356bd6866cf9ebaff970deaf8725645d161a2f94618266050",
-  "notes": "今日课表小组件压缩行高：去掉独立教师行、收紧内边距与行距，4×2 尺寸下可以完整看到两节课。地点拆成主次两段：加粗突出的「文科楼102」保留课程色，校区括注换成小字灰色跟在右侧，地点稳定单行显示。",
+  "versionCode": 39,
+  "versionName": "1.6.22",
+  "publishedAt": "2026-12-29T12:10:00Z",
+  "apkSize": 6997127,
+  "apkSha256": "839edcb7d952320f50b612d274ca028524f5e0662e765f38bd185ad9315663fb",
+  "notes": "周视图与桌面周课表小组件不再把地点截断：优先完整显示「什么楼 + 房间号」，如「数字媒体实训室306」会分两行完整写出 306，不再只剩「数字媒体实训室」；课程名里带括号的「大学英语(1)」不再拆散括号，四字课名优先整行显示。完整校区括注仍在课程详情里查看。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/izaBr8k6OU",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.21.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.21.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.21/fjpit-schedule-v1.6.21.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.21.apk"
+    "https://aka.doubaocdn.com/s/BGeV5VjnOD",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.22.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.22.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.22/fjpit-schedule-v1.6.22.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.22.apk"
   ]
 }
