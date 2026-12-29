@@ -1,15 +1,15 @@
 {
-  "versionCode": 46,
-  "versionName": "1.6.29",
-  "publishedAt": "2026-12-30T01:22:00+08:00",
-  "apkSize": 7002465,
-  "apkSha256": "6f61454a3be6deb153d43f5cfa8a6861680749217136cdc60c4514fa8cac138f",
-  "notes": "月视图点击日期后的「当天课程」弹层重新设计：统一 20sp 标题、13sp 提示与底部胶囊按钮；课程卡课名与教师名分主次，地点沿用主地点加灰色括注层级；列表高度按内容实测，3 门课完整展示不再无谓滚动，课程多时才封顶内部滚动；去掉按钮右侧远置箭头。",
+  "versionCode": 47,
+  "versionName": "1.6.30",
+  "publishedAt": "2026-12-30T01:27:00+08:00",
+  "apkSize": 7002701,
+  "apkSha256": "b02bb5e189686977348c3834b73068324fb28bcf9cce717f9a22bd407cb2f6e9",
+  "notes": "周视图单节课程放宽到两行课名：「形势与政策」「心理健康教育」「职业生涯规划」等单节课程完整显示不再省略，课名下方仍保留完整地点；两节及以上行数不变，桌面周小组件单节块空间很小仍保持单行。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/4tOiYyxO8m",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.29.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.29.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.29/fjpit-schedule-v1.6.29.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.29.apk"
+    "https://aka.doubaocdn.com/s/8aPDChN4C1",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.30.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.30.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.30/fjpit-schedule-v1.6.30.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.30.apk"
   ]
 }
