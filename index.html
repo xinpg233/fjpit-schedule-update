@@ -135,13 +135,15 @@
   .wstrip span.on b{background:#0071E3;color:#fff}
   .sfoot{margin-top:auto;padding:10px 12px 13px;font-size:7.5px;color:#A1A1A6;text-align:center;line-height:1.45;flex-shrink:0}
   .dlist{padding:7px 13px 0;display:flex;flex-direction:column;gap:7px;text-align:left}
-  .course{background:#fff;border-radius:16px;padding:9px 10px;display:flex;gap:9px;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.04)}
-  .ctime{flex:0 0 54px;font-feature-settings:"tnum";text-align:left}
-  .ctime b{display:block;font-size:12px;font-weight:700;line-height:1.2;color:#1D1D1F}
-  .ctime i{display:block;font-style:normal;font-size:9.5px;color:var(--ink3);line-height:1.4;margin-top:1px}
-  .ctime em{display:block;font-style:normal;font-size:9px;color:#AEAEB2;line-height:1.4}
-  .cbar{flex:0 0 3px;height:30px;border-radius:99px;background:var(--blue)}
-  .cbar.p{background:#7C6BE8}.cbar.g{background:#27AE78}.cbar.o{background:#F59E0B}
+  .course{background:#fff;border-radius:16px;padding:7px 9px 7px 8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .ctime{flex:0 0 58px;font-feature-settings:"tnum";text-align:left;border-radius:13px;padding:7px 7px 6px;background:#EFECFE}
+  .ctime b{display:block;font-size:11px;font-weight:700;line-height:1.2;color:#5B21B6}
+  .ctime i{display:block;font-style:normal;font-size:8.5px;color:#6E6E73;line-height:1.4;margin-top:1px}
+  .ctime em{display:block;font-style:normal;font-size:8px;color:#86868B;line-height:1.4}
+  .course.t1 .ctime{background:#EFECFE}.course.t1 .ctime b{color:#5B21B6}
+  .course.t2 .ctime{background:#E4F4FE}.course.t2 .ctime b{color:#1D4ED8}
+  .course.t3 .ctime{background:#EEFDF6}.course.t3 .ctime b{color:#065F46}
+  .course.t4 .ctime{background:#FEF4CE}.course.t4 .ctime b{color:#92400E}
   .cinfo{flex:1;min-width:0}
   .cinfo strong{display:block;font-size:13.5px;font-weight:600;line-height:1.25;letter-spacing:-.01em;color:#1D1D1F;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .cinfo span{display:block;font-size:10.5px;color:var(--ink3);line-height:1.35;margin-top:2px}
@@ -181,16 +183,18 @@
     background:#fff;color:#1D1D1F;border-radius:26px;text-align:left;
     box-shadow:0 44px 90px -26px rgba(0,0,0,.95),0 14px 32px -12px rgba(0,0,0,.55),0 0 0 1px rgba(255,255,255,.1);
   }
-  .dw-today{width:322px;padding:18px 20px 19px}
-  .dw-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:11px}
+  .dw-today{width:322px;padding:15px 14px 14px}
+  .dw-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;padding:0 4px}
   .dw-title{font-size:15px;font-weight:650;letter-spacing:-.015em}
   .dw-sub{font-size:11.5px;color:var(--ink3)}
-  .dw-row{display:flex;align-items:center;gap:11px;padding:10px 0;border-top:1px solid #F0F0F2}
-  .dw-row:first-of-type{border-top:0;padding-top:2px}
-  .dw-t{flex:0 0 48px;font-feature-settings:"tnum"}
-  .dw-t b{display:block;font-size:11.5px;font-weight:700;line-height:1.2;color:#1D1D1F}
-  .dw-t i{display:block;font-style:normal;font-size:9.5px;color:var(--ink3);margin-top:2px;line-height:1.25}
-  .dw-bar{flex:0 0 3px;height:34px;border-radius:99px;background:var(--blue)}
+  .dw-card{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:13px;margin-top:6px;background:#EFECFE;box-shadow:inset 0 0 0 1px rgba(91,33,182,.28)}
+  .dw-card.c2{background:#E4F4FE;box-shadow:inset 0 0 0 1px rgba(29,78,216,.28)}
+  .dw-card.c3{background:#EEFDF6;box-shadow:inset 0 0 0 1px rgba(6,95,70,.28)}
+  .dw-t{flex:0 0 42px;font-feature-settings:"tnum"}
+  .dw-t b{display:block;font-size:11.5px;font-weight:700;line-height:1.2;color:#5B21B6}
+  .dw-card.c2 .dw-t b{color:#1D4ED8}
+  .dw-card.c3 .dw-t b{color:#065F46}
+  .dw-t i{display:block;font-style:normal;font-size:9.5px;color:#86868B;margin-top:2px;line-height:1.25}
   .dw-c{flex:1;min-width:0}
   .dw-c strong{display:block;font-size:13.5px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
   .dw-c span{display:block;font-size:11px;color:var(--ink3);margin-top:2px}
@@ -310,7 +314,7 @@
   .mini-w .mw-days{gap:9px;font-size:9.5px}
   .mini-w .mw-days i{width:10px}
   .mini-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(4,15px);gap:4px;margin-top:10px}
-  .mini-grid b{border-radius:4px;display:block}
+  .mini-grid b{border-radius:4px;display:block;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
   .mini-wk .mini-grid{grid-template-rows:repeat(5,16px)}
   .mg1{grid-column:1;grid-row:1/span 2;background:#E9DFFF}
   .mg2{grid-column:2;grid-row:1/span 3;background:#FFF0C4}
@@ -322,14 +326,16 @@
   .mg8{grid-column:3;grid-row:3/span 2;background:#FFF0C4}
   .mg9{grid-column:4;grid-row:4/span 1;background:#FFF0C4}
   .mg10{grid-column:5;grid-row:4/span 1;background:#DCF5EB}
-  .mini-row{display:flex;align-items:center;gap:8px;padding:9px 0;border-top:1px solid #F0F0F2}
-  .mini-row:first-of-type{border-top:0;padding-top:2px}
-  .mini-row .mt{flex:0 0 45px;font-size:9.5px;font-weight:700;line-height:1.2;font-feature-settings:"tnum";white-space:nowrap}
-  .mini-row .mt i{display:block;font-style:normal;font-weight:500;font-size:8px;color:#AEAEB2}
-  .mini-row .mb{flex:0 0 3px;height:26px;border-radius:9px;background:var(--blue)}
+  .mini-row{display:flex;align-items:center;gap:7px;padding:6px 7px;border-radius:10px;margin-top:5px;background:#EFECFE;box-shadow:inset 0 0 0 1px rgba(91,33,182,.24)}
+  .mini-row.r2{background:#E4F4FE;box-shadow:inset 0 0 0 1px rgba(29,78,216,.24)}
+  .mini-row.r3{background:#EEFDF6;box-shadow:inset 0 0 0 1px rgba(6,95,70,.24)}
+  .mini-row .mt{flex:0 0 36px;font-size:9px;font-weight:700;line-height:1.2;color:#5B21B6;font-feature-settings:"tnum";white-space:nowrap}
+  .mini-row.r2 .mt{color:#1D4ED8}
+  .mini-row.r3 .mt{color:#065F46}
+  .mini-row .mt i{display:block;font-style:normal;font-weight:500;font-size:7.5px;color:#86868B}
   .mini-row .ml{flex:1;display:flex;flex-direction:column;gap:4px}
-  .mini-row .ml b{display:block;height:5px;border-radius:99px;background:#E4E4E9;width:80%}
-  .mini-row .ml span{display:block;height:4px;border-radius:99px;background:#F0F0F2;width:48%}
+  .mini-row .ml b{display:block;height:5px;border-radius:99px;background:rgba(29,29,31,.16);width:80%}
+  .mini-row .ml span{display:block;height:4px;border-radius:99px;background:rgba(29,29,31,.10);width:48%}
 
   /* 15 色色板 */
   .agrid{width:clamp(290px,26vw,390px);background:#fff;color:#1D1D1F;border-radius:20px;padding:12px 12px 13px;text-align:left;box-shadow:0 36px 70px -30px rgba(0,0,0,.9),0 8px 22px -12px rgba(0,0,0,.5)}
@@ -486,11 +492,10 @@
     .m-device .sfoot{font-size:6.5px;padding:8px 10px 10px}
     .m-device .dlist{padding:6px 10px 0;gap:6px}
     .m-device .course{padding:8px 8px;border-radius:14px;gap:7px}
-    .m-device .ctime{flex:0 0 44px}
-    .m-device .ctime b{font-size:10.5px}
-    .m-device .ctime i{font-size:8.5px}
-    .m-device .ctime em{font-size:8px}
-    .m-device .cbar{height:26px}
+    .m-device .ctime{flex:0 0 46px;padding:5px 6px 4px;border-radius:11px}
+    .m-device .ctime b{font-size:9.5px}
+    .m-device .ctime i{font-size:8px}
+    .m-device .ctime em{font-size:7.5px}
     .m-device .cinfo strong{font-size:12px}
     .m-device .cinfo span{font-size:9.5px}
     .m-device .dlist{padding-bottom:2px}
@@ -523,11 +528,10 @@
     .dw-today,.dw-week{width:100%;max-width:342px}
     .dw-today{padding:15px 16px 15px;border-radius:22px}
     .dw-week{padding:16px 16px 17px;border-radius:22px}
-    .dw-row{padding:8px 0;gap:9px}
-    .dw-t{flex:0 0 44px}
+    .dw-card{padding:7px 9px;gap:8px;margin-top:5px}
+    .dw-t{flex:0 0 38px}
     .dw-t b{font-size:10.5px}
     .dw-t i{font-size:9px}
-    .dw-bar{height:30px}
     .dw-c strong{font-size:12.5px}
     .dw-c span{font-size:10px}
     .mw-grid{grid-template-rows:repeat(6,21px);gap:5px}
@@ -643,8 +647,8 @@
       <a href="#log">更新日志</a>
       <a href="https://github.com/xinpg233/fjpit-schedule-update" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <a class="gnav-dl" id="navDl" href="apk/fjpit-schedule-v1.6.22.apk" download>
-      下载 <span id="navVer">v1.6.22</span>
+    <a class="gnav-dl" id="navDl" href="apk/fjpit-schedule-v1.6.23.apk" download>
+      下载 <span id="navVer">v1.6.23</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5"/></svg>
     </a>
   </div>
@@ -662,13 +666,13 @@
     <p class="hero-sub">课表，一眼就懂</p>
     <p class="hero-fine">日、周、月三视图，桌面小组件，教务自动同步</p>
     <div class="btn-row">
-      <a class="pill-btn primary" id="downloadBtn" href="apk/fjpit-schedule-v1.6.22.apk" download>下载 APK</a>
+      <a class="pill-btn primary" id="downloadBtn" href="apk/fjpit-schedule-v1.6.23.apk" download>下载 APK</a>
       <a class="pill-btn outline" href="#features">进一步了解</a>
     </div>
-    <p class="hero-meta"><span id="heroVer">v1.6.22</span><span class="sep">·</span><b id="metaSize">6.7 MB</b><span class="sep">·</span>Android 8.0 及以上<span class="sep">·</span><b id="metaDate">2026-12-29</b> 更新<b id="metaVer" hidden>v1.6.22</b></p>
+    <p class="hero-meta"><span id="heroVer">v1.6.23</span><span class="sep">·</span><b id="metaSize">6.7 MB</b><span class="sep">·</span>Android 8.0 及以上<span class="sep">·</span><b id="metaDate">2026-12-29</b> 更新<b id="metaVer" hidden>v1.6.23</b></p>
     <div class="hero-links">
       <a href="https://github.com/xinpg233/fjpit-schedule-update/releases/latest" target="_blank" rel="noopener">GitHub Release</a>
-      <a id="mirrorLink" href="https://aka.doubaocdn.com/s/jHEbvVIwQw" target="_blank" rel="noopener">备用直链下载</a>
+      <a id="mirrorLink" href="https://aka.doubaocdn.com/s/IrVjn79m9l" target="_blank" rel="noopener">备用直链下载</a>
       <a href="#install">怎么安装</a>
     </div>
   </div>
@@ -729,24 +733,20 @@
             <span><em>周日</em><b>3</b></span>
           </div>
           <div class="dlist">
-            <div class="course">
-              <div class="ctime"><b>08:30</b><i>到 10:05</i><em>1-2 节</em></div>
-              <span class="cbar"></span>
+            <div class="course t2">
+              <div class="ctime"><b>08:30</b><i>到 10:05</i><em>第1-2节</em></div>
               <div class="cinfo"><strong>艺术鉴赏</strong><span>教学楼 A201</span></div>
             </div>
-            <div class="course">
-              <div class="ctime"><b>10:25</b><i>到 12:00</i><em>3-4 节</em></div>
-              <span class="cbar p"></span>
+            <div class="course t1">
+              <div class="ctime"><b>10:25</b><i>到 12:00</i><em>第3-4节</em></div>
               <div class="cinfo"><strong>演讲与口才</strong><span>教学楼 B103</span></div>
             </div>
-            <div class="course">
-              <div class="ctime"><b>14:00</b><i>到 15:35</i><em>5-6 节</em></div>
-              <span class="cbar g"></span>
+            <div class="course t3">
+              <div class="ctime"><b>14:00</b><i>到 15:35</i><em>第5-6节</em></div>
               <div class="cinfo"><strong>心理健康</strong><span>实训楼 204</span></div>
             </div>
-            <div class="course">
-              <div class="ctime"><b>15:55</b><i>到 17:30</i><em>7-8 节</em></div>
-              <span class="cbar o"></span>
+            <div class="course t4">
+              <div class="ctime"><b>15:55</b><i>到 17:30</i><em>第7-8节</em></div>
               <div class="cinfo"><strong>劳动教育</strong><span>综合楼 301</span></div>
             </div>
           </div>
@@ -785,19 +785,16 @@
             <span><em>周日</em><b>3</b></span>
           </div>
           <div class="dlist">
-            <div class="course">
-              <div class="ctime"><b>08:30</b><i>到 10:05</i><em>1-2 节</em></div>
-              <span class="cbar"></span>
+            <div class="course t2">
+              <div class="ctime"><b>08:30</b><i>到 10:05</i><em>第1-2节</em></div>
               <div class="cinfo"><strong>艺术鉴赏</strong><span>教学楼 A201</span></div>
             </div>
-            <div class="course">
-              <div class="ctime"><b>10:25</b><i>到 12:00</i><em>3-4 节</em></div>
-              <span class="cbar p"></span>
+            <div class="course t1">
+              <div class="ctime"><b>10:25</b><i>到 12:00</i><em>第3-4节</em></div>
               <div class="cinfo"><strong>演讲与口才</strong><span>教学楼 B103</span></div>
             </div>
-            <div class="course">
-              <div class="ctime"><b>14:00</b><i>到 15:35</i><em>5-6 节</em></div>
-              <span class="cbar g"></span>
+            <div class="course t3">
+              <div class="ctime"><b>14:00</b><i>到 15:35</i><em>第5-6节</em></div>
               <div class="cinfo"><strong>心理健康</strong><span>实训楼 204</span></div>
             </div>
           </div>
@@ -818,10 +815,10 @@
   <p class="dark-sub rv">不用打开 App，点亮屏幕就知道今天几点上课、在哪上；整周的课也在一张小卡片里看得清清楚楚</p>
   <div class="dark-stage rv" aria-hidden="true">
     <div class="dw dw-today">
-      <div class="dw-head"><span class="dw-title">今日课表</span><span class="dw-sub">周一</span></div>
-      <div class="dw-row"><div class="dw-t"><b>08:30</b><i>到 10:05</i></div><span class="dw-bar"></span><div class="dw-c"><strong>艺术鉴赏</strong><span>教学楼 A201</span></div></div>
-      <div class="dw-row"><div class="dw-t"><b>10:25</b><i>到 12:00</i></div><span class="dw-bar" style="background:#7C6BE8"></span><div class="dw-c"><strong>演讲与口才</strong><span>教学楼 B103</span></div></div>
-      <div class="dw-row"><div class="dw-t"><b>14:00</b><i>到 15:35</i></div><span class="dw-bar" style="background:#27AE78"></span><div class="dw-c"><strong>心理健康</strong><span>实训楼 204</span></div></div>
+      <div class="dw-head"><span class="dw-title">今日 · 12/29 周二</span><span class="dw-sub">下一节 14:00</span></div>
+      <div class="dw-card"><div class="dw-t"><b>08:30</b><i>到 10:05</i></div><div class="dw-c"><strong>艺术鉴赏</strong><span>教学楼 A201</span></div></div>
+      <div class="dw-card c2"><div class="dw-t"><b>10:25</b><i>到 12:00</i></div><div class="dw-c"><strong>演讲与口才</strong><span>教学楼 B103</span></div></div>
+      <div class="dw-card c3"><div class="dw-t"><b>14:00</b><i>到 15:35</i></div><div class="dw-c"><strong>心理健康</strong><span>实训楼 204</span></div></div>
     </div>
     <div class="dw dw-week">
       <div class="mw-head"><span class="mw-title">周课表</span><span class="mw-days"><span class="d today"><i>周一</i><b>28</b></span><span class="d"><i>周二</i><b>29</b></span><span class="d"><i>周三</i><b>30</b></span><span class="d"><i>周四</i><b>31</b></span><span class="d"><i>周五</i><b>1</b></span></span></div>
@@ -830,7 +827,7 @@
   </div>
   <div class="dark-points rv">
     <div><b>两种尺寸</b><span>「今日课表」按天列出时间与地点；「周课表」一屏铺开整周</span></div>
-    <div><b>课程色块</b><span>浅色圆角底搭配左侧细色条，沿用教务官方配色，柔和不眼花</span></div>
+    <div><b>课程色块</b><span>浅色圆角底搭配同色系细描边，沿用教务官方配色，柔和不眼花</span></div>
     <div><b>自动刷新</b><span>App 同步课表后，桌面小组件随之更新，不用手动维护</span></div>
   </div>
 </section>
@@ -889,7 +886,7 @@
     <div class="art" aria-hidden="true">
       <div class="update-card">
         <div class="up-top"><b>软件更新</b><span>设置</span></div>
-        <div class="up-ver"><strong>v1.6.22</strong><i>最新版本</i></div>
+        <div class="up-ver"><strong>v1.6.23</strong><i>最新版本</i></div>
         <div class="up-bar"><b></b></div>
         <div class="up-foot">
           <span class="up-ok"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg>已下载并通过校验</span>
@@ -938,9 +935,9 @@
       <div class="duo">
         <div class="mini-w mini-t">
           <div class="mw-head" style="margin-bottom:8px"><span class="mw-title">今日课表</span><span class="dw-sub" style="font-size:9px">周一</span></div>
-          <div class="mini-row"><span class="mt">08:30<i>到 10:05</i></span><span class="mb"></span><span class="ml"><b></b><span></span></span></div>
-          <div class="mini-row"><span class="mt">10:25<i>到 12:00</i></span><span class="mb" style="background:#7C6BE8"></span><span class="ml"><b></b><span></span></span></div>
-          <div class="mini-row"><span class="mt">14:00<i>到 15:35</i></span><span class="mb" style="background:#27AE78"></span><span class="ml"><b></b><span></span></span></div>
+          <div class="mini-row"><span class="mt">08:30<i>到 10:05</i></span><span class="ml"><b></b><span></span></span></div>
+          <div class="mini-row r2"><span class="mt">10:25<i>到 12:00</i></span><span class="ml"><b></b><span></span></span></div>
+          <div class="mini-row r3"><span class="mt">14:00<i>到 15:35</i></span><span class="ml"><b></b><span></span></span></div>
         </div>
         <div class="mini-w mini-wk">
           <div class="mw-head" style="margin-bottom:8px"><span class="mw-title">周课表</span><span class="mw-days"><i>一</i><i>二</i><i>三</i><i>四</i><i>五</i></span></div>
@@ -1007,7 +1004,7 @@
         <span class="verify-hint">下载后可在文件管理器核对，确保安装包完整、未被替换</span>
       </div>
       <dl class="verify-grid">
-        <div><dt>文件名</dt><dd id="vFile" class="mono">fjpit-schedule-v1.6.22.apk</dd></div>
+        <div><dt>文件名</dt><dd id="vFile" class="mono">fjpit-schedule-v1.6.23.apk</dd></div>
         <div><dt>大小</dt><dd id="vSize" class="mono">6.7 MB</dd></div>
         <div><dt>发布日期</dt><dd id="vDate" class="mono">2026-12-28</dd></div>
       </dl>
@@ -1027,6 +1024,7 @@
     <h2>更新日志</h2>
     <p class="log-sub">一直在打磨，最近几个版本的改动</p>
     <ul class="log-list">
+      <li><span class="ver">v1.6.23</span><span class="date">12-29</span><span class="txt">地点显示分出主次：日课表与课程详情的主地点（什么楼 + 房间号）保持醒目，括号里的校区、直播室等补充信息自动缩小变灰但完整保留；今日课表小组件去掉左侧悬浮色条，改为浅色圆角卡片搭配同色系细描边，与周视图、周小组件风格统一。</span></li>
       <li><span class="ver">v1.6.22</span><span class="date">12-29</span><span class="txt">周视图与桌面周课表小组件地点写完整：优先保留「什么楼 + 房间号」，「数字媒体实训室306」两行完整显示不再截掉 306；课程名括号组不拆行，四字课名优先整行显示。</span></li>
       <li><span class="ver">v1.6.21</span><span class="date">12-29</span><span class="txt">今日课表小组件压缩行高：教师名并入课名行、收紧内边距与间距，4×2 尺寸能完整看到两节课；地点拆成两段，突出「文科楼102」这类主地点，校区括注换成小字灰色跟在右侧，稳定单行。</span></li>
       <li><span class="ver">v1.6.20</span><span class="date">12-29</span><span class="txt">周视图与周课表小组件去掉课程块内侧的悬浮色条，改为 Apple 日历（macOS）事件块式浅色填充加同色系极细描边，文字留白重新调整，整块更干净；官网示意同步调整。</span></li>
@@ -1043,10 +1041,11 @@
       <li><span class="ver">v1.6.8</span><span class="date">12-28</span><span class="txt">日期条改为苹果日历式；空状态换成极简日历线框；周课表去掉多余提示，月课表去掉描边更清爽。</span></li>
     </ul>
     <details class="archive">
-      <summary><span>旧版本安装包归档</span><span class="arch-sub">v1.3.0 – v1.6.21 · 仅作回退备用</span></summary>
+      <summary><span>旧版本安装包归档</span><span class="arch-sub">v1.3.0 – v1.6.22 · 仅作回退备用</span></summary>
       <div class="arch-body">
         <p>建议优先使用页面顶部的最新版本。如果新版本在你的手机上遇到问题，可以临时装回旧版；旧版可能缺少新功能与修复。</p>
         <div class="arch-chips">
+          <a href="apk/fjpit-schedule-v1.6.22.apk" download>v1.6.22</a>
           <a href="apk/fjpit-schedule-v1.6.21.apk" download>v1.6.21</a>
           <a href="apk/fjpit-schedule-v1.6.20.apk" download>v1.6.20</a>
           <a href="apk/fjpit-schedule-v1.6.19.apk" download>v1.6.19</a>
@@ -1102,16 +1101,16 @@
 
 <!-- ===== 移动端底部下载条 ===== -->
 <div class="dock">
-  <a class="pill-btn primary" id="downloadBtnDock" href="apk/fjpit-schedule-v1.6.22.apk" download>下载 APK · v1.6.22</a>
+  <a class="pill-btn primary" id="downloadBtnDock" href="apk/fjpit-schedule-v1.6.23.apk" download>下载 APK · v1.6.23</a>
 </div>
 
 <script>
 /* 页面版本信息自动跟随 update.json，发新版本不用改 HTML */
 (function(){
   var fallback = {
-    versionName:"1.6.22", versionCode:39, apkSize:6997127, publishedAt:"2026-12-29T12:10:00Z",
-    apkSha256:"839edcb7d952320f50b612d274ca028524f5e0662e765f38bd185ad9315663fb",
-    mirrors:["https://aka.doubaocdn.com/s/BGeV5VjnOD"]
+    versionName:"1.6.23", versionCode:40, apkSize:6996415, publishedAt:"2026-12-29T14:27:00Z",
+    apkSha256:"cbd1b32fb399ec35040ac020f5885d32afc9743aabe229eef01782e16c34d209",
+    mirrors:["https://aka.doubaocdn.com/s/IrVjn79m9l"]
   };
   function $(id){ return document.getElementById(id); }
   function fmtSize(b){ if(!b) return ""; return (b/1048576).toFixed(1)+" MB"; }
