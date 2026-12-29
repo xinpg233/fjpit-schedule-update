@@ -1,15 +1,15 @@
 {
-  "versionCode": 37,
-  "versionName": "1.6.20",
-  "publishedAt": "2026-12-29T00:46:00Z",
-  "apkSize": 6993259,
-  "apkSha256": "3b89f3dbc4f8fa3c06c7a9c2ca2455972b092ef44f908bb6ab2cc891bc5c8a7c",
-  "notes": "周视图与桌面周课表小组件去掉课程块内侧的悬浮色条，改为 Apple 日历（macOS）事件块式的浅色填充加同色系极细描边，课程文字留白重新调整，整块更干净；官网示意同步调整。",
+  "versionCode": 38,
+  "versionName": "1.6.21",
+  "publishedAt": "2026-12-29T04:21:00Z",
+  "apkSize": 6994511,
+  "apkSha256": "b0499459b7e21d7356bd6866cf9ebaff970deaf8725645d161a2f94618266050",
+  "notes": "今日课表小组件压缩行高：去掉独立教师行、收紧内边距与行距，4×2 尺寸下可以完整看到两节课。地点拆成主次两段：加粗突出的「文科楼102」保留课程色，校区括注换成小字灰色跟在右侧，地点稳定单行显示。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/QbzfIbuW88",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.20.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.20.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.20/fjpit-schedule-v1.6.20.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.20.apk"
+    "https://aka.doubaocdn.com/s/izaBr8k6OU",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.21.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.21.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.21/fjpit-schedule-v1.6.21.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.21.apk"
   ]
 }
