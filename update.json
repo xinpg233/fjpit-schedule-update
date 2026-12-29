@@ -1,15 +1,15 @@
 {
-  "versionCode": 43,
-  "versionName": "1.6.26",
-  "publishedAt": "2026-12-30T00:49:00+08:00",
-  "apkSize": 6997099,
-  "apkSha256": "1e6efa966c9a01262915289577e02240ce48c3aba8cf6720530c5b0dd3458483",
-  "notes": "周视图与桌面周课表小组件放宽多节课程名称行数：两节连排最多 5 行、三节及以上 6–7 行，长课名如「习近平新时代中国特色社会主义思想概论」可完整显示不再省略，地点仍完整保留；官网首屏日课表示意同步补充灰色校区括注。",
+  "versionCode": 44,
+  "versionName": "1.6.27",
+  "publishedAt": "2026-12-30T00:59:00+08:00",
+  "apkSize": 6997207,
+  "apkSha256": "3a76017e0ffaf06f9ca54a94ada30f39bfe908f3e73a81093c18a1d44a565c14",
+  "notes": "今日课表小组件在「今天」状态真正隐藏「今天」按钮，标题与左右箭头在卡片内对称居中，切到其它日期时才出现胶囊「今天」；官网「日 · 周 · 月」示意同步改版：日视图改为浅色圆角描边课程卡，周视图色块撑满面板并加细描边，月视图改为日期 + 同色细描边课程条；主界面底部状态栏长学号或窄屏时自动缩字号保持单行。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/g4BIqzu9Lv",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.26.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.26.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.26/fjpit-schedule-v1.6.26.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.26.apk"
+    "https://aka.doubaocdn.com/s/VC4Ok4su5y",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.27.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.27.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.27/fjpit-schedule-v1.6.27.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.27.apk"
   ]
 }

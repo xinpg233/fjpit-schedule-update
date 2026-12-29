@@ -256,25 +256,38 @@
   .pane-tab{align-self:flex-start;font-size:10.5px;font-weight:600;color:var(--blue);background:#EAF3FF;border-radius:99px;padding:3px 9px;margin-bottom:10px}
   .pane.mid .pane-tab{background:#EFEAFE;color:#5B4BD6}
   .pane:last-child .pane-tab{background:#E4F7EF;color:#167F58}
-  .p-row{display:flex;align-items:center;gap:6px;padding:6px 0;border-bottom:1px solid #F2F2F4}
-  .p-row:last-child{border-bottom:0}
-  .p-time{flex:0 0 28px;font-size:8px;font-weight:700;color:var(--ink);font-feature-settings:"tnum";line-height:1.2}
-  .p-time i{display:block;font-style:normal;font-weight:500;font-size:7px;color:#AEAEB2;margin-top:1px}
-  .p-bar{flex:0 0 2px;height:20px;border-radius:9px;background:var(--blue)}
-  .p-lines{flex:1;display:flex;flex-direction:column;gap:4px}
-  .p-lines b{display:block;height:5px;border-radius:99px;background:#E4E4E9;width:86%}
-  .p-lines span{display:block;height:4px;border-radius:99px;background:#EFEFF2;width:52%}
-  .pane.mid .p-bar{background:#7C6BE8}
-  .pane:last-child .p-lines b{background:#D5F0E5}
-  .p-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-auto-rows:15px;gap:4px;flex:1;padding-top:2px}
-  .p-grid b{border-radius:4px}
-  .p-month{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin-top:4px}
-  .p-month i{display:block;aspect-ratio:1;border-radius:50%;background:#EFEFF2}
-  .p-month i.on{background:#0071E3}
-  .p-month i.c1{background:#EDE3FF}
-  .p-month i.c2{background:#FFF3CE}
-  .p-month i.c3{background:#DFF6EE}
-  .p-month i.c4{background:#E0EFFF}
+  /* 日视图：浅色圆角卡片 + 同色系细描边，对应 App 当前的课程卡样式 */
+  .p-row{display:flex;align-items:center;gap:5px;padding:6px;margin-bottom:5px;border-radius:10px;background:#F4F1FE;box-shadow:inset 0 0 0 1px rgba(91,33,182,.22)}
+  .p-row:last-child{margin-bottom:0}
+  .p-row.r2{background:#EAF5FE;box-shadow:inset 0 0 0 1px rgba(29,78,216,.22)}
+  .p-row.r3{background:#EEFBF5;box-shadow:inset 0 0 0 1px rgba(6,95,70,.22)}
+  .p-row.r4{background:#FEF7DE;box-shadow:inset 0 0 0 1px rgba(146,64,14,.22)}
+  .p-row.r5{background:#FFF0F5;box-shadow:inset 0 0 0 1px rgba(190,24,93,.22)}
+  .p-time{flex:0 0 28px;font-size:8px;font-weight:700;color:#5B21B6;font-feature-settings:"tnum";line-height:1.2}
+  .p-row.r2 .p-time{color:#1D4ED8}
+  .p-row.r3 .p-time{color:#0F766E}
+  .p-row.r4 .p-time{color:#B45309}
+  .p-row.r5 .p-time{color:#BE185D}
+  .p-time i{display:block;font-style:normal;font-weight:500;font-size:6.5px;color:#86868B;margin-top:1px}
+  .p-lines{flex:1;display:flex;flex-direction:column;gap:3px;min-width:0}
+  .p-lines b{display:block;height:4px;border-radius:99px;background:rgba(29,29,31,.18);width:88%}
+  .p-lines span{display:block;height:3px;border-radius:99px;background:rgba(29,29,31,.11);width:56%}
+  /* 周视图：浅色色块同步加细描边 */
+  .p-grid{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);gap:4px;flex:1;padding-top:2px}
+  .p-grid b{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.07)}
+  /* 月视图：日期 + 同色系细描边课程条，替代旧版圆点 */
+  .pm-head{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin:0 0 2px;text-align:center;font-size:5px;line-height:7px;font-weight:600;color:#AEAEB2}
+  .p-month{display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(5,1fr);gap:2px;margin-top:0;flex:1;min-height:0}
+  .pm-day{display:flex;flex-direction:column;gap:2px;min-height:0;overflow:hidden}
+  .pm-day i{display:block;font-style:normal;font-size:6px;line-height:7px;font-weight:600;color:#86868B;font-feature-settings:"tnum"}
+  .pm-day.out i{color:#C7C7CC}
+  .pm-day.today i{color:#0071E3;font-weight:800}
+  .pm-day b{display:block;height:4px;flex:0 0 4px;border-radius:2px}
+  .pm-day b.p1{background:#EFEAFE;box-shadow:inset 0 0 0 1px rgba(91,33,182,.3)}
+  .pm-day b.p2{background:#E4F3FE;box-shadow:inset 0 0 0 1px rgba(29,78,216,.3)}
+  .pm-day b.p3{background:#E9F9F2;box-shadow:inset 0 0 0 1px rgba(6,95,70,.3)}
+  .pm-day b.p4{background:#FEF3CE;box-shadow:inset 0 0 0 1px rgba(146,64,14,.3)}
+  .pm-day b.p5{background:#FFE8F0;box-shadow:inset 0 0 0 1px rgba(190,24,93,.3)}
 
   /* 应用内更新卡片 */
   .update-card{width:440px;background:#fff;color:#1D1D1F;border-radius:26px;padding:24px 24px 21px;text-align:left;box-shadow:0 36px 70px -28px rgba(0,0,0,.9),0 8px 22px -10px rgba(0,0,0,.5)}
@@ -554,14 +567,18 @@
     .pane{width:104px;height:190px;border-radius:16px;padding:9px}
     .pane.mid{transform:translateY(-12px)}
     .pane-tab{font-size:8.5px;padding:2px 7px;margin-bottom:7px}
-    .p-row{gap:4px;padding:4px 0}
-    .p-time{flex:0 0 21px;font-size:6.5px}
+    .p-row{gap:4px;padding:4px 5px;margin-bottom:4px;border-radius:8px}
+    .p-time{flex:0 0 22px;font-size:6.5px}
     .p-time i{font-size:6px}
-    .p-bar{height:15px}
-    .p-lines b{height:4px}
-    .p-lines span{height:3px}
-    .p-grid{grid-auto-rows:10px;gap:3px}
-    .p-month{gap:2px}
+    .p-lines{gap:2px}
+    .p-lines b{height:3px}
+    .p-lines span{height:2.5px}
+    .p-grid{gap:3px}
+    .pm-head{font-size:4.5px;line-height:6px;margin-bottom:1px}
+    .p-month{gap:1px 2px}
+    .pm-day{gap:1.5px}
+    .pm-day i{font-size:5.5px;line-height:6px}
+    .pm-day b{height:3px;flex-basis:3px;border-radius:1.5px}
     .update-card{width:308px;padding:17px 17px 16px;border-radius:22px}
     .up-ver strong{font-size:23px}
     .up-top b{font-size:15px}
@@ -649,8 +666,8 @@
       <a href="#log">更新日志</a>
       <a href="https://github.com/xinpg233/fjpit-schedule-update" target="_blank" rel="noopener">GitHub</a>
     </nav>
-    <a class="gnav-dl" id="navDl" href="apk/fjpit-schedule-v1.6.26.apk" download>
-      下载 <span id="navVer">v1.6.26</span>
+    <a class="gnav-dl" id="navDl" href="apk/fjpit-schedule-v1.6.27.apk" download>
+      下载 <span id="navVer">v1.6.27</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5"/></svg>
     </a>
   </div>
@@ -668,13 +685,13 @@
     <p class="hero-sub">课表，一眼就懂</p>
     <p class="hero-fine">日、周、月三视图，桌面小组件，教务自动同步</p>
     <div class="btn-row">
-      <a class="pill-btn primary" id="downloadBtn" href="apk/fjpit-schedule-v1.6.26.apk" download>下载 APK</a>
+      <a class="pill-btn primary" id="downloadBtn" href="apk/fjpit-schedule-v1.6.27.apk" download>下载 APK</a>
       <a class="pill-btn outline" href="#features">进一步了解</a>
     </div>
-    <p class="hero-meta"><span id="heroVer">v1.6.26</span><span class="sep">·</span><b id="metaSize">6.7 MB</b><span class="sep">·</span>Android 8.0 及以上<span class="sep">·</span><b id="metaDate">2026-12-30</b> 更新<b id="metaVer" hidden>v1.6.26</b></p>
+    <p class="hero-meta"><span id="heroVer">v1.6.27</span><span class="sep">·</span><b id="metaSize">6.7 MB</b><span class="sep">·</span>Android 8.0 及以上<span class="sep">·</span><b id="metaDate">2026-12-30</b> 更新<b id="metaVer" hidden>v1.6.27</b></p>
     <div class="hero-links">
       <a href="https://github.com/xinpg233/fjpit-schedule-update/releases/latest" target="_blank" rel="noopener">GitHub Release</a>
-      <a id="mirrorLink" href="https://aka.doubaocdn.com/s/g4BIqzu9Lv" target="_blank" rel="noopener">备用直链下载</a>
+      <a id="mirrorLink" href="https://aka.doubaocdn.com/s/VC4Ok4su5y" target="_blank" rel="noopener">备用直链下载</a>
       <a href="#install">怎么安装</a>
     </div>
   </div>
@@ -817,7 +834,7 @@
   <p class="dark-sub rv">不用打开 App，点亮屏幕就知道今天几点上课、在哪上；整周的课也在一张小卡片里看得清清楚楚</p>
   <div class="dark-stage rv" aria-hidden="true">
     <div class="dw dw-today">
-      <div class="dw-head"><span class="dw-title">今日 · 12/29 周二</span><span class="dw-sub">下一节 14:00</span></div>
+      <div class="dw-head"><span class="dw-title">今日 · 12/28 周一</span><span class="dw-sub">下一节 14:00</span></div>
       <div class="dw-card"><div class="dw-t"><b>08:30</b><i>到 10:05</i></div><div class="dw-c"><strong>艺术鉴赏</strong><span>教学楼 A201</span></div></div>
       <div class="dw-card c2"><div class="dw-t"><b>10:25</b><i>到 12:00</i></div><div class="dw-c"><strong>演讲与口才</strong><span>教学楼 B103</span></div></div>
       <div class="dw-card c3"><div class="dw-t"><b>14:00</b><i>到 15:35</i></div><div class="dw-c"><strong>心理健康</strong><span>实训楼 204</span></div></div>
@@ -846,10 +863,11 @@
       <div class="panes">
         <div class="pane">
           <span class="pane-tab">日</span>
-          <div class="p-row"><span class="p-time">08:30<i>10:05</i></span><span class="p-bar"></span><span class="p-lines"><b></b><span></span></span></div>
-          <div class="p-row"><span class="p-time">10:25<i>12:00</i></span><span class="p-bar"></span><span class="p-lines"><b></b><span></span></span></div>
-          <div class="p-row"><span class="p-time">14:00<i>15:35</i></span><span class="p-bar"></span><span class="p-lines"><b></b><span></span></span></div>
-          <div class="p-row"><span class="p-time">15:55<i>17:30</i></span><span class="p-bar"></span><span class="p-lines"><b></b><span></span></span></div>
+          <div class="p-row"><span class="p-time">08:30<i>到10:05</i></span><span class="p-lines"><b></b><span></span></span></div>
+          <div class="p-row r2"><span class="p-time">10:25<i>到12:00</i></span><span class="p-lines"><b></b><span></span></span></div>
+          <div class="p-row r3"><span class="p-time">14:00<i>到15:35</i></span><span class="p-lines"><b></b><span></span></span></div>
+          <div class="p-row r4"><span class="p-time">15:55<i>到17:30</i></span><span class="p-lines"><b></b><span></span></span></div>
+          <div class="p-row r5"><span class="p-time">19:00<i>到20:35</i></span><span class="p-lines"><b></b><span></span></span></div>
         </div>
         <div class="pane mid">
           <span class="pane-tab">周</span>
@@ -868,12 +886,43 @@
         </div>
         <div class="pane">
           <span class="pane-tab">月</span>
+          <div class="pm-head"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
           <div class="p-month">
-            <i></i><i></i><i></i><i class="c4"></i><i></i><i class="c1"></i><i></i>
-            <i class="on"></i><i class="c2"></i><i></i><i class="c3"></i><i></i><i></i><i class="c1"></i>
-            <i></i><i class="c4"></i><i class="on"></i><i></i><i class="c2"></i><i></i><i></i>
-            <i class="c3"></i><i></i><i></i><i class="c1"></i><i></i><i class="c4"></i><i></i>
-            <i></i><i class="c2"></i><i></i><i></i><i class="c3"></i><i></i><i class="on"></i>
+            <div class="pm-day out"><i>30</i></div>
+            <div class="pm-day"><i>1</i><b class="p2"></b><b class="p1"></b></div>
+            <div class="pm-day"><i>2</i><b class="p4"></b></div>
+            <div class="pm-day"><i>3</i></div>
+            <div class="pm-day"><i>4</i><b class="p3"></b><b class="p4"></b><b class="p5"></b></div>
+            <div class="pm-day"><i>5</i><b class="p2"></b></div>
+            <div class="pm-day"><i>6</i></div>
+            <div class="pm-day"><i>7</i><b class="p1"></b><b class="p3"></b></div>
+            <div class="pm-day"><i>8</i><b class="p2"></b></div>
+            <div class="pm-day"><i>9</i><b class="p4"></b><b class="p2"></b><b class="p1"></b></div>
+            <div class="pm-day"><i>10</i><b class="p3"></b><b class="p5"></b></div>
+            <div class="pm-day"><i>11</i><b class="p2"></b><b class="p4"></b></div>
+            <div class="pm-day"><i>12</i><b class="p1"></b></div>
+            <div class="pm-day"><i>13</i></div>
+            <div class="pm-day"><i>14</i><b class="p2"></b><b class="p3"></b></div>
+            <div class="pm-day"><i>15</i><b class="p4"></b><b class="p5"></b><b class="p2"></b></div>
+            <div class="pm-day"><i>16</i><b class="p1"></b></div>
+            <div class="pm-day"><i>17</i><b class="p3"></b><b class="p4"></b></div>
+            <div class="pm-day"><i>18</i><b class="p2"></b><b class="p5"></b></div>
+            <div class="pm-day"><i>19</i><b class="p1"></b></div>
+            <div class="pm-day"><i>20</i></div>
+            <div class="pm-day"><i>21</i><b class="p3"></b><b class="p2"></b></div>
+            <div class="pm-day"><i>22</i><b class="p4"></b><b class="p1"></b><b class="p5"></b></div>
+            <div class="pm-day"><i>23</i><b class="p2"></b><b class="p3"></b></div>
+            <div class="pm-day"><i>24</i><b class="p4"></b></div>
+            <div class="pm-day"><i>25</i><b class="p1"></b><b class="p2"></b><b class="p5"></b></div>
+            <div class="pm-day"><i>26</i><b class="p3"></b></div>
+            <div class="pm-day"><i>27</i></div>
+            <div class="pm-day"><i>28</i><b class="p2"></b><b class="p4"></b></div>
+            <div class="pm-day"><i>29</i><b class="p3"></b></div>
+            <div class="pm-day today"><i>30</i><b class="p1"></b><b class="p2"></b></div>
+            <div class="pm-day"><i>31</i><b class="p4"></b></div>
+            <div class="pm-day out"><i>1</i></div>
+            <div class="pm-day out"><i>2</i></div>
+            <div class="pm-day out"><i>3</i></div>
           </div>
         </div>
       </div>
@@ -888,7 +937,7 @@
     <div class="art" aria-hidden="true">
       <div class="update-card">
         <div class="up-top"><b>软件更新</b><span>设置</span></div>
-        <div class="up-ver"><strong>v1.6.26</strong><i>最新版本</i></div>
+        <div class="up-ver"><strong>v1.6.27</strong><i>最新版本</i></div>
         <div class="up-bar"><b></b></div>
         <div class="up-foot">
           <span class="up-ok"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.6 2.6L16 9.7"/></svg>已下载并通过校验</span>
@@ -1006,7 +1055,7 @@
         <span class="verify-hint">下载后可在文件管理器核对，确保安装包完整、未被替换</span>
       </div>
       <dl class="verify-grid">
-        <div><dt>文件名</dt><dd id="vFile" class="mono">fjpit-schedule-v1.6.26.apk</dd></div>
+        <div><dt>文件名</dt><dd id="vFile" class="mono">fjpit-schedule-v1.6.27.apk</dd></div>
         <div><dt>大小</dt><dd id="vSize" class="mono">6.7 MB</dd></div>
         <div><dt>发布日期</dt><dd id="vDate" class="mono">2026-12-28</dd></div>
       </dl>
@@ -1026,6 +1075,7 @@
     <h2>更新日志</h2>
     <p class="log-sub">一直在打磨，最近几个版本的改动</p>
     <ul class="log-list">
+      <li><span class="ver">v1.6.27</span><span class="date">12-30</span><span class="txt">今日课表小组件在「今天」状态下真正隐藏「今天」按钮，标题与左右箭头左右对称居中，浏览其它日期时才出现胶囊「今天」；官网「日 · 周 · 月」示意同步改版：日视图改为浅色圆角描边课程卡，周视图色块撑满面板并加细描边，月视图改为日期 + 同色细描边课程条；主界面底部状态栏在长学号或窄屏下自动缩字号保持单行。</span></li>
       <li><span class="ver">v1.6.26</span><span class="date">12-30</span><span class="txt">周视图与桌面周课表小组件放宽多节课程名称行数：两节连排最多 5 行、三节及以上 6–7 行，长课名如「习近平新时代中国特色社会主义思想概论」可完整显示不再省略，地点仍完整保留；官网首屏日课表示意同步补充灰色校区括注。</span></li>
       <li><span class="ver">v1.6.25</span><span class="date">12-30</span><span class="txt">月视图自适应铺满屏幕，底部不再留大片空白；月标题放大，月历课程条改为同色细描边圆角块。课程详情时间改为胶囊标签，地点主地点单独一行、括号补充信息整体另起一行缩小变灰且完整保留；今日小组件去掉多余的「地点」小标签，时间块垂直居中。</span></li>
       <li><span class="ver">v1.6.24</span><span class="date">12-29</span><span class="txt">今日课表小组件右上角「今天」改为胶囊圆角，不再出现直角浅蓝色块；地点主次层级与浅色细描边卡片保持上一版样式。</span></li>
@@ -1046,10 +1096,11 @@
       <li><span class="ver">v1.6.8</span><span class="date">12-28</span><span class="txt">日期条改为苹果日历式；空状态换成极简日历线框；周课表去掉多余提示，月课表去掉描边更清爽。</span></li>
     </ul>
     <details class="archive">
-      <summary><span>旧版本安装包归档</span><span class="arch-sub">v1.3.0 – v1.6.25 · 仅作回退备用</span></summary>
+      <summary><span>旧版本安装包归档</span><span class="arch-sub">v1.3.0 – v1.6.26 · 仅作回退备用</span></summary>
       <div class="arch-body">
         <p>建议优先使用页面顶部的最新版本。如果新版本在你的手机上遇到问题，可以临时装回旧版；旧版可能缺少新功能与修复。</p>
         <div class="arch-chips">
+          <a href="apk/fjpit-schedule-v1.6.26.apk" download>v1.6.26</a>
           <a href="apk/fjpit-schedule-v1.6.25.apk" download>v1.6.25</a>
           <a href="apk/fjpit-schedule-v1.6.24.apk" download>v1.6.24</a>
           <a href="apk/fjpit-schedule-v1.6.23.apk" download>v1.6.23</a>
@@ -1116,9 +1167,9 @@
 /* 页面版本信息自动跟随 update.json，发新版本不用改 HTML */
 (function(){
   var fallback = {
-    versionName:"1.6.26", versionCode:43, apkSize:6997099, publishedAt:"2026-12-30T00:49:00+08:00",
-    apkSha256:"1e6efa966c9a01262915289577e02240ce48c3aba8cf6720530c5b0dd3458483",
-    mirrors:["https://aka.doubaocdn.com/s/g4BIqzu9Lv"]
+    versionName:"1.6.27", versionCode:44, apkSize:6997207, publishedAt:"2026-12-30T00:59:00+08:00",
+    apkSha256:"3a76017e0ffaf06f9ca54a94ada30f39bfe908f3e73a81093c18a1d44a565c14",
+    mirrors:["https://aka.doubaocdn.com/s/VC4Ok4su5y"]
   };
   function $(id){ return document.getElementById(id); }
   function fmtSize(b){ if(!b) return ""; return (b/1048576).toFixed(1)+" MB"; }
