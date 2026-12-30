@@ -1,15 +1,15 @@
 {
-  "versionCode": 61,
-  "versionName": "1.6.44",
-  "publishedAt": "2026-12-30T13:35:00+08:00",
-  "apkSize": 7016307,
-  "apkSha256": "14f2f81f00089dcff0a4e4c03cdf4345304d15cf62c915133b475eb25e1bd084",
-  "notes": "按教务系统重新核对第18周课表：1月1日无课；有晚课（课程结束超过18:00）的当天不再排晚自习；其余晚自习规则不变。",
+  "versionCode": 62,
+  "versionName": "1.6.45",
+  "publishedAt": "2026-12-30T13:48:00+08:00",
+  "apkSize": 7016243,
+  "apkSha256": "08d9b8762258043808d7b043b1048ea88c1b16ec70fcf34b2c971b3d18d939f8",
+  "notes": "全面按教务系统核对：课程、日期、节次、教师与地点原文均直接取教务 /schedule 与 /scheduleTime 返回，地点不补写不猜测；有晚课（结束超过18:00）当天不排晚自习。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/kxns3dRYUg",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.44.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.44.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.44/fjpit-schedule-v1.6.44.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.44.apk"
+    "https://aka.doubaocdn.com/s/oeVSUoH5Nx",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.45.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.45.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.45/fjpit-schedule-v1.6.45.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.45.apk"
   ]
 }
