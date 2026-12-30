@@ -1,15 +1,15 @@
 {
-  "versionCode": 53,
-  "versionName": "1.6.36",
-  "publishedAt": "2026-12-30T08:37:00+08:00",
-  "apkSize": 7010614,
-  "apkSha256": "94bd7e245806d5b1dd4c5452525cc8e984f5907e66790b179321ce1707b479b1",
-  "notes": "今日课表小组件恢复之前的柔和课程配色：每门课按教务官方色做浅色圆角底 + 左侧同色细竖条，不再统一灰色、也不加描边；重新排版保留长课名与完整地点，卡片间距 10dp。",
+  "versionCode": 54,
+  "versionName": "1.6.37",
+  "publishedAt": "2026-12-30T09:07:00+08:00",
+  "apkSize": 7010258,
+  "apkSha256": "b00e16e30ab24cc3957ad7535f6a4c62767fd6ab5c4469a9ba36d68d899326a8",
+  "notes": "今日课表小组件地点改为按教务原文完整显示：保留「基础实训室（平潭校区实训一南楼）」「文科楼101（平潭校区文科楼）」里的全部括注信息，不再拆分或省略，单行放不下时自动缩字；柔和课程色浅底 + 左侧细色条、无描边的样式保持不变。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/UkKwR6NqJj",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.36.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.36.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.36/fjpit-schedule-v1.6.36.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.36.apk"
+    "https://aka.doubaocdn.com/s/UZOSIIS6ed",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.37.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.37.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.37/fjpit-schedule-v1.6.37.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.37.apk"
   ]
 }
