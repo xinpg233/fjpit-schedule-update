@@ -1,15 +1,15 @@
 {
-  "versionCode": 57,
-  "versionName": "1.6.40",
-  "publishedAt": "2026-12-30T11:13:00+08:00",
-  "apkSize": 7011339,
-  "apkSha256": "847ad208f3d8c11cd5684bfd74c27d9d750fc19cb4bcdf68fa6841952e2c83da",
-  "notes": "今日小组件同步应用内日课表风格：白色圆角卡片 + 教务官方浅色时间块，不再整张卡片铺彩色，底色更克制；周课表与桌面周小组件的地点按教务原文完整显示，保留校区、楼名、直播室全部括注。",
+  "versionCode": 58,
+  "versionName": "1.6.41",
+  "publishedAt": "2026-12-30T11:37:00+08:00",
+  "apkSize": 7012147,
+  "apkSha256": "06ab1894524a2b3779731c545c5468cbcc2bd8be9a54e06953339512e66f0444",
+  "notes": "更新：1）今日小组件恢复原来的柔和课程色卡片 + 左侧细色条样式，仅把整卡底色柔化（同应用内色系减半强度），不加描边；2）周课表按教务原文完整显示地点，括号内容按语义换行，不再出现单字乱拆；3）每天新增晚自习 19:00–20:45，地点文科楼302。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/XaXEIcYPLn",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.40.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.40.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.40/fjpit-schedule-v1.6.40.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.40.apk"
+    "https://aka.doubaocdn.com/s/QskLZLWy0n",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.41.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.41.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.41/fjpit-schedule-v1.6.41.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.41.apk"
   ]
 }
