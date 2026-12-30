@@ -1,15 +1,15 @@
 {
-  "versionCode": 63,
-  "versionName": "1.6.46",
-  "publishedAt": "2026-12-30T14:02:00+08:00",
-  "apkSize": 7017087,
-  "apkSha256": "6d99a2f1344a69d60440b769145b8dbbeaed982f01f1530feb62082505194dc3",
-  "notes": "设置页新增「重新登录」：清除本机登录状态和全部课表缓存，回到登录页重新走教务登录并拉取最新课表（账号密码保留预填）。",
+  "versionCode": 64,
+  "versionName": "1.6.47",
+  "publishedAt": "2026-12-30T17:55:00+08:00",
+  "apkSize": 7017203,
+  "apkSha256": "93bd06c4d5860ecdf3a66e0eede0fd1e951361e2954c691baf2de79e75b117a6",
+  "notes": "今日小组件放大字号并加宽内边距，文字不再被色块切边；刷新按钮旋转时不再出现外框；晚自习直接排进原课表最后一行，不再单独另起时间行。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/IOPtLP1RNo",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.46.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.46.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.46/fjpit-schedule-v1.6.46.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.46.apk"
+    "https://aka.doubaocdn.com/s/gZUPwImW0Z",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.47.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.47.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.47/fjpit-schedule-v1.6.47.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.47.apk"
   ]
 }
