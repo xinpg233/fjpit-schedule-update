@@ -1,15 +1,15 @@
 {
-  "versionCode": 50,
-  "versionName": "1.6.33",
-  "publishedAt": "2026-12-30T07:51:00+08:00",
-  "apkSize": 7002565,
-  "apkSha256": "7773a225ddc132523239da47baca64c4003499d1a328902efd6a1fd07ae43ff6",
-  "notes": "今日课表小组件再微调：两门课的小卡片间距从 6dp 拉开到 10dp，呼吸感更足；去掉卡片外圈的彩色描边，只保留苹果风的柔和浅色底和圆角，看起来更干净。",
+  "versionCode": 51,
+  "versionName": "1.6.34",
+  "publishedAt": "2026-12-30T08:07:00+08:00",
+  "apkSize": 7011449,
+  "apkSha256": "c74c27257ac7d412962e2d15328b3daf8a96695ed59007c4e404c35d54e3cd8a",
+  "notes": "今日课表小组件回到简洁的浅灰卡片：统一浅灰底、圆角、不加描边，左侧只保留一条细色条标识课程色；重新排字——去掉教师名和「地点」标签，课名、起止时间、地点按字重和字号分层，小卡片间距 10dp。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/aNCEPIXC2z",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.33.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.33.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.33/fjpit-schedule-v1.6.33.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.33.apk"
+    "https://aka.doubaocdn.com/s/s5BEX0GU0i",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.34.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.34.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.34/fjpit-schedule-v1.6.34.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.34.apk"
   ]
 }
