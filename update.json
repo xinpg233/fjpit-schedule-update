@@ -1,15 +1,15 @@
 {
-  "versionCode": 66,
-  "versionName": "1.6.49",
-  "publishedAt": "2026-12-30T18:18:00+08:00",
-  "apkSize": 7017051,
-  "apkSha256": "e2c594d6a53dc26201b4213a179bad831fa7d0b5b51fdbbfec7b9c83011207e5",
-  "notes": "应用内周课表放大课名、节次、星期与日期字号，加宽行高；地点整词换行更易读。",
+  "versionCode": 67,
+  "versionName": "1.6.50",
+  "publishedAt": "2026-12-30T19:42:00+08:00",
+  "apkSize": 7018803,
+  "apkSha256": "2c33ddf4f88da397aa51d7a27f50790efad7178242e58dbf80d7f45fc630a0f2",
+  "notes": "周课表地点字号放大，楼名房间号更清晰；设置页下载按钮改为蓝色圆角主按钮。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/QM8BvWH4Mb",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.49.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.49.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.49/fjpit-schedule-v1.6.49.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.49.apk"
+    "https://aka.doubaocdn.com/s/usT0FXiOKz",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.50.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.50.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.50/fjpit-schedule-v1.6.50.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.50.apk"
   ]
 }
