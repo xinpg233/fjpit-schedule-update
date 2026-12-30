@@ -1,15 +1,15 @@
 {
-  "versionCode": 67,
-  "versionName": "1.6.50",
-  "publishedAt": "2026-12-30T19:42:00+08:00",
-  "apkSize": 7018803,
-  "apkSha256": "2c33ddf4f88da397aa51d7a27f50790efad7178242e58dbf80d7f45fc630a0f2",
-  "notes": "周课表地点字号放大，楼名房间号更清晰；设置页下载按钮改为蓝色圆角主按钮。",
+  "versionCode": 68,
+  "versionName": "1.7.0",
+  "publishedAt": "2026-12-30T20:10:00+08:00",
+  "apkSize": 7019483,
+  "apkSha256": "a88622a62fa73fb5ffa50dccda6526959ed7344d54cf9e96fba4de3f6c017fe7",
+  "notes": "今日小组件重新留白、文字不再贴色块边缘，应用启动立刻刷新小组件；周课表晚自习左栏改为 19:00–20:45。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/usT0FXiOKz",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.50.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.50.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.50/fjpit-schedule-v1.6.50.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.50.apk"
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.0.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.0.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.0.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.7.0/fjpit-schedule-v1.7.0.apk",
+    "https://aka.doubaocdn.com/s/8RlwU4wQ6T"
   ]
 }
