@@ -1,15 +1,15 @@
 {
-  "versionCode": 51,
-  "versionName": "1.6.34",
-  "publishedAt": "2026-12-30T08:07:00+08:00",
-  "apkSize": 7011449,
-  "apkSha256": "c74c27257ac7d412962e2d15328b3daf8a96695ed59007c4e404c35d54e3cd8a",
-  "notes": "今日课表小组件回到简洁的浅灰卡片：统一浅灰底、圆角、不加描边，左侧只保留一条细色条标识课程色；重新排字——去掉教师名和「地点」标签，课名、起止时间、地点按字重和字号分层，小卡片间距 10dp。",
+  "versionCode": 52,
+  "versionName": "1.6.35",
+  "publishedAt": "2026-12-30T08:14:00+08:00",
+  "apkSize": 7010426,
+  "apkSha256": "d9b211f13f9c07df7199594df66df836faa5b79bc6d6bc72ea4effe06bc9e7de",
+  "notes": "今日课表小组件细节修正：沿用极简浅灰卡片、左侧细色条、无描边的样式；重新排字后长课名（如「Photoshop基础与创意应用」）可一行完整显示，地点副信息宽度放宽到 96dp，「基础实训室 · 平潭校区实训一南楼」也能完整显示；卡片间距保持 10dp。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/s5BEX0GU0i",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.34.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.34.apk",
-    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.34/fjpit-schedule-v1.6.34.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.34.apk"
+    "https://aka.doubaocdn.com/s/c40SCmBdhJ",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.6.35.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.6.35.apk",
+    "https://github.com/xinpg233/fjpit-schedule-update/releases/download/v1.6.35/fjpit-schedule-v1.6.35.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.6.35.apk"
   ]
 }
