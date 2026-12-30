@@ -1,16 +1,16 @@
 {
-  "versionCode": 69,
-  "versionName": "1.7.1",
-  "publishedAt": "2026-12-30T22:32:00+08:00",
-  "apkSize": 7020331,
-  "apkSha256": "50dde6f154b2d83a2f40b5438c9a0041c334870e11f42df3dbaff438236c60b3",
-  "notes": "下载线路优化：国内 CDN 优先并增加字节直链兜底，单线路超时缩短到 30 秒，失败时提示更清楚。",
+  "versionCode": 70,
+  "versionName": "1.7.2",
+  "publishedAt": "2026-12-30T22:42:00+08:00",
+  "apkSize": 7021135,
+  "apkSha256": "d03c2859e8652f2b10f1e636232c3aea0e8cdcdcf2b7bd307878663512562cd2",
+  "notes": "周课表去掉第10/11节和独立晚自习行，晚自习直接并入第9节原行显示 19:00–20:45；今日小组件改为中性浅灰卡片+彩色细条和彩色时间，不再用色块底切字。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/0UHPe8E8Mj",
-    "https://p9-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/b1752a1e907a4332bda2c949b2e429ba.apk?lk3s=8e244e95&rcl=202612302225563387C3D73B51CBFCEFBD&rrcfp=cb23d0ed&x-expires=1799245818&x-signature=fDUSc5ESuLVRjIbeFwQd8EDN%2Fd8%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.1.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.1.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.1.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.1.apk"
+    "https://aka.doubaocdn.com/s/fU1KVKgSXu",
+    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/849cf22f2cb7450fb4269b89f4933afc.apk?lk3s=8e244e95&rcl=20261230223539B486957AD4AEC4FC46CA&rrcfp=cb23d0ed&x-expires=1799246493&x-signature=p%2FsY0AbrjvAh0Fncax99%2BTSQYXQ%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.2.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.2.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.2.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.2.apk"
   ]
 }
