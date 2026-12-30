@@ -1,16 +1,16 @@
 {
-  "versionCode": 71,
-  "versionName": "1.7.3",
-  "publishedAt": "2026-12-30T23:08:00+08:00",
-  "apkSize": 7021107,
-  "apkSha256": "6978b7cb95d2b7bdd69ecb6fc1a684a560f75e5ceac8ffad5caf462567c62528",
-  "notes": "今日小组件卡片加入非常浅的课程色底纹（只保留约三成原色），配彩色细条和彩色时间，柔和区分不同课程。",
+  "versionCode": 72,
+  "versionName": "1.7.4",
+  "publishedAt": "2026-12-31T07:52:00+08:00",
+  "apkSize": 7021103,
+  "apkSha256": "7beb68021a62dcd0e8c990ba5c1d21f848db0c3311f06e584412029a47b907b8",
+  "notes": "今日小组件两张课程卡片之间的空白间距缩小一半（6dp → 3dp），排布更紧凑。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/FGxlBmigUp",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/8d0d96ab5c3c47bfb4b0ea39b7313cce.apk?lk3s=8e244e95&rcl=20261230230432E65DEA754189F2FE188A&rrcfp=cb23d0ed&x-expires=1799248125&x-signature=HqUdLM25gVIk1udHScAO1xHCBHU%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.3.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.3.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.3.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.3.apk"
+    "https://aka.doubaocdn.com/s/wdU4lLkX9l",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/edb5e1fecd15486a9087feaeb7b57f58.apk?lk3s=8e244e95&rcl=20261231074753610AB30748FC3B087017&rrcfp=cb23d0ed&x-expires=1799279470&x-signature=kA4ARsJxat9D0iu4PoAPisglw8Y%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.4.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.4.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.4.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.4.apk"
   ]
 }
