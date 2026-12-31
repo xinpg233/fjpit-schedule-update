@@ -1,16 +1,16 @@
 {
-  "versionCode": 72,
-  "versionName": "1.7.4",
-  "publishedAt": "2026-12-31T07:52:00+08:00",
-  "apkSize": 7021103,
-  "apkSha256": "7beb68021a62dcd0e8c990ba5c1d21f848db0c3311f06e584412029a47b907b8",
-  "notes": "今日小组件两张课程卡片之间的空白间距缩小一半（6dp → 3dp），排布更紧凑。",
+  "versionCode": 73,
+  "versionName": "1.7.5",
+  "publishedAt": "2026-12-31T08:03:00+08:00",
+  "apkSize": 7021423,
+  "apkSha256": "dfdd5c5bb0a5bd7fb3d1456071f922a723b03582af98e2cc445eeb86857deceb",
+  "notes": "今日小组件课程超过两节时，底部显示极小的「还有 N 节 · 下滑查看」提示，样式参照苹果小组件的轻量提示。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/wdU4lLkX9l",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/edb5e1fecd15486a9087feaeb7b57f58.apk?lk3s=8e244e95&rcl=20261231074753610AB30748FC3B087017&rrcfp=cb23d0ed&x-expires=1799279470&x-signature=kA4ARsJxat9D0iu4PoAPisglw8Y%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.4.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.4.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.4.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.4.apk"
+    "https://aka.doubaocdn.com/s/kRvNgOyKno",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/ffba11ae2d354270b44f2a9adbf8ac33.apk?lk3s=8e244e95&rcl=20261231075744F8958B90C7E7490BA2A2&rrcfp=cb23d0ed&x-expires=1799280154&x-signature=gYzfAkiVuVsySoEULlfQHy4qRIY%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.5.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.7.5.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.7.5.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.7.5.apk"
   ]
 }
