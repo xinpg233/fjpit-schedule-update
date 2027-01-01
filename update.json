@@ -1,17 +1,17 @@
 {
-  "versionCode": 88,
-  "versionName": "1.9.0",
-  "publishedAt": "2027-01-01T22:02:00+08:00",
-  "apkSize": 7060267,
-  "apkSha256": "bce8ed2f037911f15b45618900d78a566479e0c76acf6a30765d04c628d1510c",
-  "notes": "同时接入 Android 16 标准实况通知（POST_PROMOTED_NOTIFICATIONS、requestPromotedOngoing、shortCriticalText）与小米超级岛参数；去除通知进度蓝条；开发者模式的超级岛状态页增加 Android API 与实况通知状态；开发者密码本机永久记住。",
+  "versionCode": 89,
+  "versionName": "1.9.1",
+  "publishedAt": "2027-01-01T22:42:00+08:00",
+  "apkSize": 7060427,
+  "apkSha256": "925a7ac26dad833a2ab1eaf6fbc610f6d75817c78f604e94a1d8947ac47973b2",
+  "notes": "按 Android 16 实况通知规范移除 setColorized(true)（文档明确禁止），保留 requestPromotedOngoing、shortCriticalText 与 POST_PROMOTED_NOTIFICATIONS；状态页增加实况通知权限显示。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/WStKlTxYXI",
-    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/24596081f487490ba2ffa4f3a7763963.apk?lk3s=8e244e95&rcl=20270101220106CCCAF1B676FBADA1FBF9&rrcfp=cb23d0ed&x-expires=1799417226&x-signature=h5Gy8ynjYX5Ugg8Zgyj43rHc0k4%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.0.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.0.apk"
+    "https://aka.doubaocdn.com/s/u7nTy5LzfJ",
+    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/7ec03da14f004e5bbf135784fad7500b.apk?lk3s=8e244e95&rcl=202701012241033EAF86B3B574ADAAA198&rrcfp=cb23d0ed&x-expires=1799419602&x-signature=AAaYZaEk2HDtNSlXW7ibMKsnits%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.1.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.1.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.1.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.1.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.9.0.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.9.1.apk"
 }
