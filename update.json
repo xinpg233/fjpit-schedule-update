@@ -1,17 +1,17 @@
 {
-  "versionCode": 92,
-  "versionName": "1.9.4",
-  "publishedAt": "2027-01-01T23:22:00+08:00",
-  "apkSize": 7066199,
-  "apkSha256": "1c112078dfb48466ac0419d7631bacc31b15fd1115875e681d78b2b4e40f2674",
-  "notes": "状态栏胶囊改用小米自定义焦点栏布局：黑底白字，课程在左、地点在右，地点字号略小，不再被系统单行动态文本截断。",
+  "versionCode": 93,
+  "versionName": "1.9.5",
+  "publishedAt": "2027-01-02T00:17:00+08:00",
+  "apkSize": 7065779,
+  "apkSha256": "54105a9e387f5b0d5ca61a8b8248d692490a0c6aa749397e62edcd8e702ea32b",
+  "notes": "摘要态左侧去掉应用图标，改为课名文字；右侧继续显示楼名+房间号，把原图标占用的宽度让给文字。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/UqvylFnNlw",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/bfecc90cfb3f4080bed056e6c75fc824.apk?lk3s=8e244e95&rcl=2027010123211934CF201D388323ADDED6&rrcfp=cb23d0ed&x-expires=1799421903&x-signature=wrNcEILjAGbFd6bbmyxMIyKPmVo%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.4.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.4.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.4.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.4.apk"
+    "https://aka.doubaocdn.com/s/zNHKEUt0cI",
+    "https://p9-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/94fe5c7bcfb944369ef9534c114b61de.apk?lk3s=8e244e95&rcl=202701020016132584875C7A82C9ADA942&rrcfp=cb23d0ed&x-expires=1799425147&x-signature=iyQgSrA2W%2FKbQKgHyjCkHYmpoPE%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.5.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.5.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.5.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.5.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.9.4.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.9.5.apk"
 }
