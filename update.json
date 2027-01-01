@@ -1,17 +1,17 @@
 {
-  "versionCode": 82,
-  "versionName": "1.8.4",
-  "publishedAt": "2027-01-01T21:08:00+08:00",
-  "apkSize": 7039713,
-  "apkSha256": "683953277f314025d1e643359f4e361ddbf4a211e8a6d398bddaa3bbca67b6a9",
-  "notes": "新增上课前 10 分钟提醒：系统级灵动岛/超级岛提示，只显示课名和地点，跳过晚自习；设置页新增「课程提醒」开关。",
+  "versionCode": 83,
+  "versionName": "1.8.5",
+  "publishedAt": "2027-01-01T21:11:00+08:00",
+  "apkSize": 7058255,
+  "apkSha256": "450e84b9a52a2197619c2129830b902813405c3e0f9c472ea6a982625ec1ad36",
+  "notes": "新增开发者模式（设置 → 高级 → 开发者模式，密码 325799）：可手动触发上课提醒、示例灵动岛/超级岛通知、重排闹钟、后台刷新、刷新/重置小组件、课表变动通知与检查更新。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/DnTfOPc4P0",
-    "https://p26-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/129f01bb68114c6db4bcfa0475beaa57.apk?lk3s=8e244e95&rcl=2027010121021268C46C0C03A45FA1627F&rrcfp=cb23d0ed&x-expires=1799413691&x-signature=dx1CFAzOtkqaliT%2FebprltLL3cg%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.4.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.4.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.4.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.4.apk"
+    "https://aka.doubaocdn.com/s/Z9ZMVKcIuY",
+    "https://p26-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/be8e52a20ed94fb19b8bd47209c28f7b.apk?lk3s=8e244e95&rcl=20270101211054DD47AEB34BA1EAA34D17&rrcfp=cb23d0ed&x-expires=1799414164&x-signature=ClsRFMox02LSMM8y4h3%2BmSOydUE%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.5.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.5.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.5.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.5.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.8.4.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.8.5.apk"
 }
