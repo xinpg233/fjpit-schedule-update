@@ -1,17 +1,17 @@
 {
-  "versionCode": 84,
-  "versionName": "1.8.6",
-  "publishedAt": "2027-01-01T21:24:00+08:00",
-  "apkSize": 7059735,
-  "apkSha256": "e4c4e77211d0d124a26d1ce3d3006c58a727d2b1740e1ab3677456df25cccf6a",
-  "notes": "上课提醒改为小米澎湃 OS 3 超级岛（焦点通知 V3）参数：带 miui.focus.param 与大/小岛内容，只显示课名和地点；开发者模式同步简化，去掉闹钟字样，改为「安排下一次提醒」并显示超级岛支持与焦点通知授权状态。",
+  "versionCode": 85,
+  "versionName": "1.8.7",
+  "publishedAt": "2027-01-01T21:31:00+08:00",
+  "apkSize": 7059715,
+  "apkSha256": "e06b90692e60d2dccd017843fad60b633c75c98e2a9cf2b58f14be5b21aab01d",
+  "notes": "修复 v1.8.6 发送提醒后通知不显示的问题：保留通知中心显示（isShowNotification=true）并关闭无权限过滤，焦点通知未授权时正常退回普通通知；已授权超级岛时正常显示岛。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/Ylg9A63kNd",
-    "https://p9-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/5e34a96645354ac8b66bfb5bdd69ff18.apk?lk3s=8e244e95&rcl=202701012123013583739882CE99B2B759&rrcfp=cb23d0ed&x-expires=1799414851&x-signature=aMCh0l8h%2B1MFXU7Xl2ItSE7W%2BMw%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.6.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.6.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.6.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.6.apk"
+    "https://aka.doubaocdn.com/s/n89MFlRvsz",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/35919e6bb408403595301a552efac83c.apk?lk3s=8e244e95&rcl=20270101213041F667824E9DE8D3A44553&rrcfp=cb23d0ed&x-expires=1799415232&x-signature=h2DoJKPnsSLyeQTeEQRga48NdJU%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.7.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.7.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.7.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.7.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.8.6.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.8.7.apk"
 }
