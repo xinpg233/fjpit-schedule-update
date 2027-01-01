@@ -1,17 +1,17 @@
 {
-  "versionCode": 86,
-  "versionName": "1.8.8",
-  "publishedAt": "2027-01-01T21:45:00+08:00",
-  "apkSize": 7059895,
-  "apkSha256": "25c49a83f1ed4e7ef3cfa261201107f721aeb5873d7d73dbe9ce045b61b7317b",
-  "notes": "修复超级岛参数不符合小米模板库的问题：大岛右侧图文组件补全必填的 picInfo，移除左侧组件不允许的 frontTitle 字段，使设备授权焦点通知后可正常以超级岛展示。",
+  "versionCode": 87,
+  "versionName": "1.8.9",
+  "publishedAt": "2027-01-01T21:53:00+08:00",
+  "apkSize": 7060235,
+  "apkSha256": "bb98808c6412ceee598f34b60f4237079362a7e942021f3bca4820b1f8066e33",
+  "notes": "修正超级岛图标参数层级（放入 miui.focus.pics），移除通知进度条（不再带蓝条）；开发者模式在同一设备输过一次密码后永久记住，清除应用数据才会重置。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/i0XUNYOvl6",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/2a5361f4c7674ac0aeabb42410bb4da4.apk?lk3s=8e244e95&rcl=202701012144360D3BC988E5265BA5EBD6&rrcfp=cb23d0ed&x-expires=1799416040&x-signature=uDiwOia6jKQuF7nnhrZuBFRnTT8%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.8.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.8.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.8.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.8.apk"
+    "https://aka.doubaocdn.com/s/DxtIWQzim1",
+    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/4ac57abf99634ad6bb8ccb9b344f156a.apk?lk3s=8e244e95&rcl=20270101215252EC5B81172F16E3A42E8D&rrcfp=cb23d0ed&x-expires=1799416587&x-signature=OqEsY0tzEH6T9CaOE%2BeiIKiUcDs%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.9.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.8.9.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.8.9.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.8.9.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.8.8.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.8.9.apk"
 }
