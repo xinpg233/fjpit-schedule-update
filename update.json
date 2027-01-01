@@ -1,17 +1,17 @@
 {
-  "versionCode": 96,
-  "versionName": "1.10.0",
-  "publishedAt": "2027-01-02T01:15:00+08:00",
-  "apkSize": 7072403,
-  "apkSha256": "61af46bcabac10ad4666857689b178f389c9c232b0573281605159cd0d18274d",
-  "notes": "多品牌实况提醒兼容：OPPO/一加（ColorOS 16）、三星（One UI 8 Now Bar）、荣耀（MagicOS 10）等 Android 16 机型统一走标准实况通知，非小米机型标题改为课程简称+楼名房间号，避免各家胶囊截断；开发者模式新增品牌识别与实况路线诊断。vivo/iQOO 国行原子岛仍需 vivo 白名单，华为鸿蒙 5+ 需独立鸿蒙应用。",
+  "versionCode": 97,
+  "versionName": "1.10.1",
+  "publishedAt": "2027-01-02T01:26:00+08:00",
+  "apkSize": 7073647,
+  "apkSha256": "289a91274bfccfdba0dc9c4e3b13e95cf56da7a3450e56c2dc49893c8ed3e854",
+  "notes": "继续补齐多品牌兼容：vivo/iQOO 通知附带原子通知本地创建参数（场景 METTING，未获白名单时自动回退普通通知）；OPPO/一加、荣耀、三星等非小米机型通知展开卡显示完整课名和地点；开发者模式新增通知总开关、提醒渠道状态和 vivo 参数诊断。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/uOpUbFwXvh",
-    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/489de853731a45918c7943009e746e88.apk?lk3s=8e244e95&rcl=20270102011419D66CFC41CB2D58AF3E22&rrcfp=cb23d0ed&x-expires=1799428906&x-signature=AoyeJnX5ErvGpRfIFOWICTyc8bU%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.0.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.0.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.10.0.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.10.0.apk"
+    "https://aka.doubaocdn.com/s/dmwqlNUuJT",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/a0a8111633854312b25e335ab05f2f17.apk?lk3s=8e244e95&rcl=2027010201252002E99F65CE159BB30D7B&rrcfp=cb23d0ed&x-expires=1799429366&x-signature=mF6UO1jCEzY4YlEdUVTjAqyqH5U%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.1.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.1.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.10.1.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.10.1.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.10.0.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.10.1.apk"
 }
