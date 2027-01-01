@@ -1,17 +1,17 @@
 {
-  "versionCode": 91,
-  "versionName": "1.9.3",
-  "publishedAt": "2027-01-01T23:12:00+08:00",
-  "apkSize": 7064411,
-  "apkSha256": "8f2161bc41334977434aa695a6840d581f0eb338918fb7cc966269796dd47bd5",
-  "notes": "状态栏胶囊课名正常字号放左侧、地点缩小到 80% 放右侧，保证长地点完整显示；新增 App 内深浅色模式（跟随系统/浅色/深色）。",
+  "versionCode": 92,
+  "versionName": "1.9.4",
+  "publishedAt": "2027-01-01T23:22:00+08:00",
+  "apkSize": 7066199,
+  "apkSha256": "1c112078dfb48466ac0419d7631bacc31b15fd1115875e681d78b2b4e40f2674",
+  "notes": "状态栏胶囊改用小米自定义焦点栏布局：黑底白字，课程在左、地点在右，地点字号略小，不再被系统单行动态文本截断。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/BQeiYJnAQp",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/fc1b87072c234ee5af1bdc0f16feb1bf.apk?lk3s=8e244e95&rcl=20270101231128C4216AA144CFA8AB914B&rrcfp=cb23d0ed&x-expires=1799421362&x-signature=scxWywIIzLG5LbkYoemedcvXjgQ%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.3.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.3.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.3.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.3.apk"
+    "https://aka.doubaocdn.com/s/UqvylFnNlw",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/bfecc90cfb3f4080bed056e6c75fc824.apk?lk3s=8e244e95&rcl=2027010123211934CF201D388323ADDED6&rrcfp=cb23d0ed&x-expires=1799421903&x-signature=wrNcEILjAGbFd6bbmyxMIyKPmVo%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.4.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.4.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.4.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.4.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.9.3.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.9.4.apk"
 }
