@@ -1,17 +1,17 @@
 {
-  "versionCode": 90,
-  "versionName": "1.9.2",
-  "publishedAt": "2027-01-01T22:53:00+08:00",
-  "apkSize": 7061623,
-  "apkSha256": "aa6c9fa016df66ff5035acf98b610ee6beabf84e97564f42d8cb32548d1ecdae",
-  "notes": "摘要态（状态栏黑色胶囊）同时显示课名与地点：拆分为楼名+房间号，Android 实况通知 shortCriticalText 也带地点；调整展开卡深浅色文字适配，去掉多余时间戳。",
+  "versionCode": 91,
+  "versionName": "1.9.3",
+  "publishedAt": "2027-01-01T23:12:00+08:00",
+  "apkSize": 7064411,
+  "apkSha256": "8f2161bc41334977434aa695a6840d581f0eb338918fb7cc966269796dd47bd5",
+  "notes": "状态栏胶囊课名正常字号放左侧、地点缩小到 80% 放右侧，保证长地点完整显示；新增 App 内深浅色模式（跟随系统/浅色/深色）。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/P1o9LqsQ7c",
-    "https://p26-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/8b58cafc66c54cdb9f7b23fdc3dda3ac.apk?lk3s=8e244e95&rcl=20270101225210ED1592DC9867E2D3CD3D&rrcfp=cb23d0ed&x-expires=1799420238&x-signature=uEfjTAjq00TxzbaMzz9TUV001GE%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.2.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.2.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.2.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.2.apk"
+    "https://aka.doubaocdn.com/s/BQeiYJnAQp",
+    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/fc1b87072c234ee5af1bdc0f16feb1bf.apk?lk3s=8e244e95&rcl=20270101231128C4216AA144CFA8AB914B&rrcfp=cb23d0ed&x-expires=1799421362&x-signature=scxWywIIzLG5LbkYoemedcvXjgQ%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.3.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.9.3.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.9.3.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.9.3.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.9.2.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.9.3.apk"
 }
