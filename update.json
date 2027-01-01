@@ -1,17 +1,17 @@
 {
-  "versionCode": 97,
-  "versionName": "1.10.1",
-  "publishedAt": "2027-01-02T01:26:00+08:00",
-  "apkSize": 7073647,
-  "apkSha256": "289a91274bfccfdba0dc9c4e3b13e95cf56da7a3450e56c2dc49893c8ed3e854",
-  "notes": "继续补齐多品牌兼容：vivo/iQOO 通知附带原子通知本地创建参数（场景 METTING，未获白名单时自动回退普通通知）；OPPO/一加、荣耀、三星等非小米机型通知展开卡显示完整课名和地点；开发者模式新增通知总开关、提醒渠道状态和 vivo 参数诊断。",
+  "versionCode": 98,
+  "versionName": "1.10.2",
+  "publishedAt": "2027-01-02T01:46:00+08:00",
+  "apkSize": 7073779,
+  "apkSha256": "27f5f7d2379bc1e18c94ab68edda9ba6d85195bb2818eca1d2c11e9031e9eb44",
+  "notes": "按官方文档复核实况通知：确认 Android 16 实况条件、字段名、vivo 原子通知本地参数无误；修正设置页与开发者模式里过时的“仅小米”文案；补充跨品牌通知单测并连续三轮全量测试通过。",
   "mirrors": [
-    "https://aka.doubaocdn.com/s/dmwqlNUuJT",
-    "https://p3-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/a0a8111633854312b25e335ab05f2f17.apk?lk3s=8e244e95&rcl=2027010201252002E99F65CE159BB30D7B&rrcfp=cb23d0ed&x-expires=1799429366&x-signature=mF6UO1jCEzY4YlEdUVTjAqyqH5U%3D",
-    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.1.apk",
-    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.1.apk",
-    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.10.1.apk",
-    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.10.1.apk"
+    "https://aka.doubaocdn.com/s/Sk8SzuZmY6",
+    "https://p6-flow-sign.byteimg.com/tos-cn-i-ik7evvg4ik/rc/pc/super_tool/dcd315fe35334ff8b29df726f673a7de.apk?lk3s=8e244e95&rcl=2027010201305202E99F65CE159BB3307F&rrcfp=cb23d0ed&x-expires=1799430426&x-signature=ZqHQctzivHU1QnrzP1twVk11I30%3D",
+    "https://testingcf.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.2.apk",
+    "https://cdn.jsdelivr.net/gh/xinpg233/fjpit-schedule-update@main/apk/fjpit-schedule-v1.10.2.apk",
+    "https://xinpg233.github.io/fjpit-schedule-update/apk/fjpit-schedule-v1.10.2.apk",
+    "https://raw.githubusercontent.com/xinpg233/fjpit-schedule-update/main/apk/fjpit-schedule-v1.10.2.apk"
   ],
-  "apkUrl": "apk/fjpit-schedule-v1.10.1.apk"
+  "apkUrl": "apk/fjpit-schedule-v1.10.2.apk"
 }
